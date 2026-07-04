@@ -1,0 +1,16 @@
+FROM python:3.11-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    HF_HOME=/opt/hf
+
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 build-essential && \
+    rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY query_engine.py hybrid_agent_tool.py agent_hybrid_cli.py ./
+COPY neural-embeds/salvage_hybrid.py ./neural-embeds/salvage_hybrid.py
+
+ENTRYPOINT ["python", "agent_hybrid_cli.py"]

@@ -1,0 +1,37 @@
+# Secrets and local configuration
+credential.txt
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated corpora, embeddings, and indexes
+extracted/docs/
+extracted/tables/
+extracted/chunks/
+extracted/bm25_index/
+extracted/*.json
+extracted/*.jsonl
+neural-embeds/salvaged/
+neural-embeds/faiss_nornikel/
+neural-embeds/*.7z
+neural-embeds/*.ipynb
+embeddings/
+artifacts/
+*.faiss
+*.npy
+*.pkl
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

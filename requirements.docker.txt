@@ -1,0 +1,10 @@
+# Runtime deps for the nn-hack hybrid-RAG Streamlit app (GPU image).
+# torch + CUDA come from the pytorch base image; do NOT pin torch here.
+sentence-transformers>=3,<6
+faiss-cpu>=1.8,<2          # flat index search on CPU is fine (~0.5s); GPU win is the reranker (torch)
+bm25s[stem]>=0.3,<0.4      # pulls PyStemmer
+numpy>=1.26
+scipy>=1.11
+streamlit>=1.36
+smolagents>=1.2
+litellm>=1.40

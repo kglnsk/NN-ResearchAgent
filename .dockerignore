@@ -1,0 +1,14 @@
+# Keep the build context tiny — data + models are mounted at run time, not baked in.
+extracted/
+neural-embeds/salvaged/
+neural-embeds/faiss_nornikel/
+neural-embeds/extracted.7z
+neural-embeds/Base.ipynb
+neural-embeds/__pycache__/
+neural-embeds/faiss_nornikel/faiss_nornikel/index.pkl
+__pycache__/
+*.pyc
+.git/
+credential.txt
+*.md
+problem.txt
